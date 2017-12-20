@@ -2,7 +2,13 @@
 
 <p id="demo"></p>
 
-<script>var x = function (a,b){return a*b;}document.getElementById("demo").innerHTML = x;</script>`
+<script>var x = function (a,b){
+
+return a*b;
+
+}
+
+document.getElementById("demo").innerHTML = x;</script>`
 
 Функція вище закінчується точкою з комою, оскільки вона є частиною виконуваного виразу- твердження.
 
