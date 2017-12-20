@@ -1,4 +1,4 @@
-## Self-Invoking Functions
+
 
 Функціональні вирази можливо зробити Self-Invoking Functions, тобто такими, які самі себе викликають.
 
